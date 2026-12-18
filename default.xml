@@ -9,7 +9,7 @@
 
    <remote fetch="git://codeaurora.org/quic/la"
            name="caf"
-           review="codeaurora.org"/>
+           review="codelinaro.org"/>
 
   <remote  name="ex"
            fetch="https://github.com/AospExtended"
