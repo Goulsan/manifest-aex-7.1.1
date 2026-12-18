@@ -7,7 +7,7 @@
   <remote  name="aosp"
            fetch="https://android.googlesource.com/" />
 
-   <remote fetch="git://codeaurora.org/quic/la"
+   <remote fetch="https://codelinaro.org"
            name="caf"
            review="codelinaro.org"/>
 
