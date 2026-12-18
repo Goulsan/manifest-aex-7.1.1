@@ -2,12 +2,18 @@
 <img src="https://github.com/AospExtended/manifest/raw/7.1.1/aex_logo.png" width="320px" height="320px" > 
 </p>
 
+<h1>WIP</h1>
+
 AospExtended Nougat
 ===========
 AospExtended is just an extension to AOSP, through which we 
 are trying to provide a stock AOSP experience along with some important 
 customization features. We have cherry-picked the features from many 
 other projects and hence we are very thankful to them.
+
+Why Goulsan's manifest fork?
+=============
+Some remotes are not working anymore. They are fixed here so you don't need to edit manifest manually.
 
 Credits
 -------
