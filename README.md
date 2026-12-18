@@ -31,11 +31,11 @@ How to Build?
 To initialize your local repository using the AospExtended trees, use a 
 command like this:
 ```bash
-repo init -u git://github.com/AospExtended/manifest.git -b 7.1.1
+repo init -u https://github.com/Goulsan/manifest-aex-7.1.1 --depth=1
 ```
 Then to sync up:
 ```bash
-repo sync -c -jx --force-sync
+repo sync -c -j$(nproc) --no-tags --no-clone-bundle
 ```
 Finally to build:
 ```bash
