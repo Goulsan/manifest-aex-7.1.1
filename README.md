@@ -13,6 +13,7 @@ other projects and hence we are very thankful to them.
 
 Why Goulsan's manifest fork?
 =============
+MEDIATEK ONLY!!!
 Some remotes are not working anymore. They are fixed here so you don't need to edit manifest manually.
 
 Credits
